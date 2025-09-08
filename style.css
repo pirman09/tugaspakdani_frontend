@@ -1,0 +1,414 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  padding-left: 0px;
+  padding-right: 0px;
+  scroll-behavior: smooth;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #b30000a7;
+  color: white;
+  padding: 20px 40px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #ffd6d6;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(to right, #ff4d4d, #b30000);
+  color: white;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.cta {
+  background-color: white;
+  color: #b30000;
+  padding: 12px 24px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.cta:hover {
+  background-color: #ffd6d6;
+}
+
+/* Sections */
+.profil_sekolah {
+  padding: 60px 40px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 100px 20px;
+}
+
+.profil_sekolah img {
+  width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+  height: 500px;
+}
+
+.profil_sekolah h2 {
+  color: #b30000;
+  font-size: 35px;
+}
+
+.profil_sekolah p {
+  color: #333;
+  font-size: 18px;
+  line-height: 1.8;
+  margin-top: 20px;
+  display: flex;
+  text-align: left;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 30px;
+  text-align: justify;
+}
+
+.side {
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  align-items: center;
+  justify-content: center;
+}
+
+.section_title h2 {
+  text-align: center;
+  font-size: 40px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  margin: 20px 20px;
+  padding: 5px;
+  max-width: 1200px;
+}
+
+.card img {
+  width: 350px;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+}
+
+.card h3 {
+  margin: 12px 0 8px;
+  font-size: 25px;
+  color: #b30000;
+}
+
+.card p {
+  color: #555;
+  font-size: 14px;
+  text-align: justify;
+  padding: 0 10px 10px;
+}
+
+.ini_jurusan {
+  padding: 60px 40px;
+
+}
+
+.ini_jurusan h2 {
+  font-size: 35px;
+  margin-bottom: 20px;
+  color: #b30000;
+  text-align: center;
+  padding-top: 100px;
+}
+
+.fasilitas_sekolah {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 4px 4px 4px 4px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  margin: auto;
+  margin-top: 40px;
+  width: 80%;
+}
+
+.fasilitas_sekolah p {
+  color: #333;
+  font-size: 18px;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+.card_fasilitas {
+  padding: 60px 40px;
+}
+
+.fasilitas_sekolah h2 {
+  text-align: center;
+  font-size: 35px;
+  color: #b30000;
+  margin-bottom: 20px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 0;
+}
+
+.contact-container {
+  max-width: 600px;
+  margin: 50px auto;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  margin: 0;
+  padding: 0;
+}
+
+.contact-container {
+  max-width: 600px;
+  background-color: #fff;
+  padding: 100px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  margin-top: 50px;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.contact-container {
+  max-width: 700px;
+  margin: 50px auto;
+  background-color: #fff;
+  padding: 40px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+}
+
+.contact-container h1 {
+  text-align: center;
+  font-size: larger;
+  color: #b30000;
+}
+
+p {
+  color: #555;
+  line-height: 1.6;
+  margin-top: 10px;
+}
+
+.school-info {
+  margin-bottom: 30px;
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-left: 4px solid #0078D7;
+  border-radius: 5px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+input,
+textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+button {
+  margin-top: 60px;
+  padding: 12px;
+  background-color: #0078D7;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  width: 150px;
+  align-self: center;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+footer {
+  background-color: #b30000;
+  color: #ecf0f1;
+  padding: 30px 0;
+  font-size: 14px;
+}
+
+.footer-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.footer-info h3 {
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.footer-info p {
+  margin: 5px 0;
+  font-size: medium;
+  color: #333;
+  font-size: large;
+}
+
+.footer-links {
+  margin: 20px 0;
+}
+
+.footer-links a {
+  color: #ecf0f1;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #1abc9c;
+}
+
+.footer-credit {
+  font-size: 12px;
+  color: #bdc3c7;
+}
